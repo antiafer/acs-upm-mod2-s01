@@ -1,0 +1,787 @@
+{
+ "version": 0.6,
+ "generator": "Overpass API 0.7.62",
+ "osm3s": {
+  "timestamp_osm_base": "2026-09-28T09:04:12Z",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+ },
+ "elements": [
+  {
+   "type": "way",
+   "id": 29071111,
+   "nodes": [
+    144379457,
+    639796173,
+    647024714,
+    431710593,
+    571924865,
+    850070474,
+    891782586,
+    115497058
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "cycleway",
+    "name": "Puente de Segovia",
+    "layer": "1",
+    "maxspeed": "30"
+   }
+  },
+  {
+   "type": "way",
+   "id": 87326537,
+   "nodes": [
+    805130755,
+    522968532,
+    389036673,
+    651967637,
+    642921402,
+    544663367,
+    837782236
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "name": "Puente de Toledo"
+   }
+  },
+  {
+   "type": "way",
+   "id": 82438211,
+   "nodes": [
+    390223342,
+    240541913,
+    116450202,
+    783444136,
+    210390828
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "name": "Puente del Rey",
+    "layer": "1",
+    "bridge:structure": "arch"
+   }
+  },
+  {
+   "type": "way",
+   "id": 61434123,
+   "nodes": [
+    453453521,
+    664154905,
+    165799856,
+    302550431,
+    479017661,
+    186154445,
+    602499287
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "footway",
+    "name": "Puente de la Reina Victoria",
+    "layer": "1"
+   }
+  },
+  {
+   "type": "way",
+   "id": 89174613,
+   "nodes": [
+    207947255,
+    838742602,
+    891386754,
+    537541072
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "name": "Puente de Praga",
+    "maxspeed": "50"
+   }
+  },
+  {
+   "type": "way",
+   "id": 6797256,
+   "nodes": [
+    615302796,
+    178319258,
+    292887983
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "residential",
+    "name": "Puente de los Franceses"
+   }
+  },
+  {
+   "type": "way",
+   "id": 26765512,
+   "nodes": [
+    641339141,
+    524750662,
+    679782141,
+    109243771,
+    302120411,
+    576216019
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "footway",
+    "name": "Pasarela de Arganzuela",
+    "layer": "1"
+   }
+  },
+  {
+   "type": "way",
+   "id": 48140785,
+   "nodes": [
+    672785884,
+    449553783,
+    589312927,
+    686735976
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "cycleway",
+    "name": "Puente de Andorra",
+    "maxspeed": "70",
+    "bridge:structure": "beam"
+   }
+  },
+  {
+   "type": "way",
+   "id": 21611163,
+   "nodes": [
+    347557405,
+    443048270,
+    866356505
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "footway",
+    "name": "Puente Oblicuo"
+   }
+  },
+  {
+   "type": "way",
+   "id": 85890434,
+   "nodes": [
+    260686720,
+    375734967,
+    766008751
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "residential",
+    "name": "Puente de San Isidro",
+    "layer": "1",
+    "maxspeed": "30"
+   }
+  },
+  {
+   "type": "way",
+   "id": 22475717,
+   "nodes": [
+    458940464,
+    763922032,
+    601964641
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "cycleway",
+    "name": "Puente Monumental de Arganzuela",
+    "layer": "1",
+    "maxspeed": "50"
+   }
+  },
+  {
+   "type": "way",
+   "id": 44412107,
+   "nodes": [
+    213766369,
+    542224615,
+    322204043
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "cycleway",
+    "name": "Puente Verde",
+    "maxspeed": "50"
+   }
+  },
+  {
+   "type": "way",
+   "id": 6333120,
+   "nodes": [
+    547130767,
+    632674420,
+    500219735,
+    610558272,
+    636847094,
+    867170104,
+    210391709,
+    313755994
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "cycleway",
+    "layer": "1"
+   }
+  },
+  {
+   "type": "way",
+   "id": 25793860,
+   "nodes": [
+    339818981,
+    299330770,
+    750973969,
+    860602520,
+    675892880,
+    209561693,
+    569773331
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "cycleway"
+   }
+  },
+  {
+   "type": "way",
+   "id": 27135019,
+   "nodes": [
+    207432646,
+    263821090,
+    730884184,
+    638237412
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "primary"
+   }
+  },
+  {
+   "type": "way",
+   "id": 17680505,
+   "nodes": [
+    268146550,
+    432211249,
+    553558733,
+    789057324,
+    197059590,
+    143628053
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "footway",
+    "layer": "1"
+   }
+  },
+  {
+   "type": "way",
+   "id": 53508059,
+   "nodes": [
+    663696834,
+    862088702,
+    462202510,
+    300173726,
+    134912366,
+    322069695
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1"
+   }
+  },
+  {
+   "type": "way",
+   "id": 93663414,
+   "nodes": [
+    763495880,
+    713445433,
+    529104844,
+    674693280
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "residential"
+   }
+  },
+  {
+   "type": "way",
+   "id": 5742129,
+   "nodes": [
+    182825964,
+    686890795,
+    442142540,
+    204778372,
+    337518125,
+    203823048
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "cycleway",
+    "layer": "1"
+   }
+  },
+  {
+   "type": "way",
+   "id": 25988156,
+   "nodes": [
+    279608068,
+    361469701,
+    263719839,
+    862879971,
+    398875725,
+    267439407,
+    868046715
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "residential"
+   }
+  },
+  {
+   "type": "way",
+   "id": 62760260,
+   "nodes": [
+    153823490,
+    469424493,
+    372441507,
+    835629324,
+    258270033,
+    113002990
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "residential",
+    "layer": "1"
+   }
+  },
+  {
+   "type": "way",
+   "id": 60243000,
+   "nodes": [
+    375341635,
+    319789916,
+    711780997,
+    326596611
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "footway"
+   }
+  },
+  {
+   "type": "way",
+   "id": 15109478,
+   "nodes": [
+    673859535,
+    206013960,
+    695852207,
+    613104982,
+    793509809
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "secondary"
+   }
+  },
+  {
+   "type": "way",
+   "id": 63692972,
+   "nodes": [
+    648351068,
+    146027360,
+    101307313,
+    197628525
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "cycleway",
+    "maxspeed": "50"
+   }
+  },
+  {
+   "type": "way",
+   "id": 47710055,
+   "nodes": [
+    367545772,
+    759687381,
+    824393160,
+    834966899,
+    235591279
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "residential",
+    "layer": "1"
+   }
+  },
+  {
+   "type": "way",
+   "id": 62853019,
+   "nodes": [
+    894314870,
+    276116683,
+    128430323,
+    570038824,
+    229750096,
+    839597676,
+    516259895
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "residential",
+    "layer": "1"
+   }
+  },
+  {
+   "type": "way",
+   "id": 28637782,
+   "nodes": [
+    257721985,
+    452938587,
+    647367285,
+    216514961,
+    169541254,
+    159599347,
+    211701634,
+    607208010
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "primary"
+   }
+  },
+  {
+   "type": "way",
+   "id": 81470868,
+   "nodes": [
+    761502274,
+    712644180,
+    134898909,
+    141911671,
+    451576496
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "footway",
+    "layer": "1",
+    "bridge:structure": "arch"
+   }
+  },
+  {
+   "type": "way",
+   "id": 21657827,
+   "nodes": [
+    527714179,
+    717737116,
+    212500248,
+    137211366,
+    239678458
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "residential",
+    "layer": "1"
+   }
+  },
+  {
+   "type": "way",
+   "id": 80236081,
+   "nodes": [
+    870449353,
+    899185631,
+    772541989,
+    753375595,
+    443873496,
+    118365079,
+    357372768
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "layer": "1",
+    "bridge:structure": "beam"
+   }
+  },
+  {
+   "type": "way",
+   "id": 16223306,
+   "nodes": [
+    696773782,
+    772400651,
+    757822585
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "cycleway",
+    "maxspeed": "70"
+   }
+  },
+  {
+   "type": "way",
+   "id": 24546607,
+   "nodes": [
+    341061030,
+    348751254,
+    396241559
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "footway",
+    "bridge:structure": "arch"
+   }
+  },
+  {
+   "type": "way",
+   "id": 20157489,
+   "nodes": [
+    363490523,
+    360518796,
+    853875305,
+    369450956,
+    195897476,
+    770798292
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1"
+   }
+  },
+  {
+   "type": "way",
+   "id": 58562118,
+   "nodes": [
+    336192190,
+    199906786,
+    327378420,
+    194863889,
+    706542439
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "secondary"
+   }
+  },
+  {
+   "type": "way",
+   "id": 29629449,
+   "nodes": [
+    620934581,
+    618145144,
+    835202176
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "layer": "1",
+    "maxspeed": "70"
+   }
+  },
+  {
+   "type": "way",
+   "id": 29062129,
+   "nodes": [
+    680110619,
+    165038676,
+    447550956,
+    808682510,
+    541887497,
+    449409847
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "footway",
+    "layer": "1"
+   }
+  },
+  {
+   "type": "way",
+   "id": 42020799,
+   "nodes": [
+    204880990,
+    540212683,
+    193565629,
+    883094617,
+    436312886,
+    830496399,
+    231000882,
+    558696857
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "layer": "1",
+    "maxspeed": "70"
+   }
+  },
+  {
+   "type": "way",
+   "id": 38049026,
+   "nodes": [
+    599100416,
+    176058012,
+    668852970,
+    546417815
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1"
+   }
+  },
+  {
+   "type": "way",
+   "id": 31610784,
+   "nodes": [
+    607578278,
+    543012582,
+    272310453,
+    873890776
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "residential",
+    "layer": "1",
+    "maxspeed": "50"
+   }
+  },
+  {
+   "type": "way",
+   "id": 17228288,
+   "nodes": [
+    467908201,
+    570259702,
+    482384270,
+    407097009,
+    567151763,
+    679150033,
+    484995858,
+    486830624
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "bridge:structure": "suspension"
+   }
+  },
+  {
+   "type": "way",
+   "id": 51053605,
+   "nodes": [
+    464442978,
+    146714567,
+    851199243,
+    389464914,
+    872333216
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "cycleway",
+    "layer": "1",
+    "maxspeed": "50",
+    "bridge:structure": "suspension"
+   }
+  },
+  {
+   "type": "way",
+   "id": 35745293,
+   "nodes": [
+    815527147,
+    822051355,
+    464631894
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "layer": "1"
+   }
+  },
+  {
+   "type": "way",
+   "id": 77491835,
+   "nodes": [
+    182379866,
+    465686435,
+    260064918,
+    490729137,
+    233369419,
+    741261646,
+    601909947
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "layer": "1",
+    "bridge:structure": "beam"
+   }
+  },
+  {
+   "type": "way",
+   "id": 10461115,
+   "nodes": [
+    893074610,
+    502919080,
+    532424962
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "cycleway"
+   }
+  },
+  {
+   "type": "way",
+   "id": 13637202,
+   "nodes": [
+    107136562,
+    558923478,
+    489269297,
+    652641466,
+    237393577
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "footway",
+    "layer": "1"
+   }
+  },
+  {
+   "type": "way",
+   "id": 73295747,
+   "nodes": [
+    317809382,
+    246407879,
+    690805820,
+    594455157,
+    142546167,
+    896404734,
+    276164458
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "primary"
+   }
+  },
+  {
+   "type": "way",
+   "id": 49785243,
+   "nodes": [
+    683625990,
+    844572083,
+    111390336,
+    640760371,
+    245281280,
+    271494764,
+    767328105
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "layer": "1"
+   }
+  }
+ ]
+}

@@ -26,3 +26,11 @@ __pycache__/
 # they must survive the patterns above
 !data/*.pdf
 !data/*.gpkg
+
+# anything the notebooks write beside themselves is a by-product, never course
+# data: the datasets all live in data/
+notebooks/*.json
+notebooks/*.jsonl
+notebooks/*.csv
+notebooks/*.html
+notebooks/raw/

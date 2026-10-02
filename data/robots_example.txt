@@ -1,0 +1,10 @@
+# robots.txt (example, saved with the page)
+User-agent: *
+Allow: /wiki/
+Disallow: /w/
+Disallow: /api/
+Disallow: /Special:
+Crawl-delay: 1
+
+User-agent: BadBot
+Disallow: /

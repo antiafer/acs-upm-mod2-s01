@@ -1,0 +1,161 @@
+{
+ "@context": {
+  "c": "http://www.w3.org/2004/02/skos/core#"
+ },
+ "page": 1,
+ "page_size": 25,
+ "total": 63,
+ "next": "https://datos.madrid.es/egob/catalogo/aforos.json?page=2",
+ "@graph": [
+  {
+   "id": 1000,
+   "name": "Aforo 1000",
+   "district": "Arganzuela",
+   "intensity": 476
+  },
+  {
+   "id": 1001,
+   "name": "Aforo 1001",
+   "district": "Centro",
+   "intensity": 1117
+  },
+  {
+   "id": 1002,
+   "name": "Aforo 1002",
+   "district": "Chamartín",
+   "intensity": 1777
+  },
+  {
+   "id": 1003,
+   "name": "Aforo 1003",
+   "district": "Retiro",
+   "intensity": 537
+  },
+  {
+   "id": 1004,
+   "name": "Aforo 1004",
+   "district": "Chamartín",
+   "intensity": 2063
+  },
+  {
+   "id": 1005,
+   "name": "Aforo 1005",
+   "district": "Retiro",
+   "intensity": 181
+  },
+  {
+   "id": 1006,
+   "name": "Aforo 1006",
+   "district": "Arganzuela",
+   "intensity": 176
+  },
+  {
+   "id": 1007,
+   "name": "Aforo 1007",
+   "district": "Centro",
+   "intensity": 633
+  },
+  {
+   "id": 1008,
+   "name": "Aforo 1008",
+   "district": "Chamartín",
+   "intensity": 2237
+  },
+  {
+   "id": 1009,
+   "name": "Aforo 1009",
+   "district": "Retiro",
+   "intensity": 849
+  },
+  {
+   "id": 1010,
+   "name": "Aforo 1010",
+   "district": "Chamartín",
+   "intensity": 1625
+  },
+  {
+   "id": 1011,
+   "name": "Aforo 1011",
+   "district": "Chamartín",
+   "intensity": 1363
+  },
+  {
+   "id": 1012,
+   "name": "Aforo 1012",
+   "district": "Chamartín",
+   "intensity": 1692
+  },
+  {
+   "id": 1013,
+   "name": "Aforo 1013",
+   "district": "Chamartín",
+   "intensity": 2382
+  },
+  {
+   "id": 1014,
+   "name": "Aforo 1014",
+   "district": "Centro",
+   "intensity": 643
+  },
+  {
+   "id": 1015,
+   "name": "Aforo 1015",
+   "district": "Retiro",
+   "intensity": 2093
+  },
+  {
+   "id": 1016,
+   "name": "Aforo 1016",
+   "district": "Retiro",
+   "intensity": 377
+  },
+  {
+   "id": 1017,
+   "name": "Aforo 1017",
+   "district": "Arganzuela",
+   "intensity": 1759
+  },
+  {
+   "id": 1018,
+   "name": "Aforo 1018",
+   "district": "Retiro",
+   "intensity": 2027
+  },
+  {
+   "id": 1019,
+   "name": "Aforo 1019",
+   "district": "Centro",
+   "intensity": 2146
+  },
+  {
+   "id": 1020,
+   "name": "Aforo 1020",
+   "district": "Retiro",
+   "intensity": 1218
+  },
+  {
+   "id": 1021,
+   "name": "Aforo 1021",
+   "district": "Chamartín",
+   "intensity": 2344
+  },
+  {
+   "id": 1022,
+   "name": "Aforo 1022",
+   "district": "Chamartín",
+   "intensity": 484
+  },
+  {
+   "id": 1023,
+   "name": "Aforo 1023",
+   "district": "Arganzuela",
+   "intensity": 145
+  },
+  {
+   "id": 1024,
+   "name": "Aforo 1024",
+   "district": "Arganzuela",
+   "intensity": 1325
+  }
+ ]
+}

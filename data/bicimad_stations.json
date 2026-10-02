@@ -1,0 +1,802 @@
+{
+ "code": "00",
+ "description": "Success",
+ "datetime": "2026-10-02T13:05:41.120",
+ "data": [
+  {
+   "id": 1,
+   "name": "001 - Estación 1",
+   "address": "Calle 1 n.º 56",
+   "activate": 1,
+   "no_available": 0,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.770198,
+     40.444719
+    ]
+   },
+   "dock": {
+    "total_bases": 24,
+    "dock_bikes": 17,
+    "free_bases": 7
+   },
+   "light": 2
+  },
+  {
+   "id": 2,
+   "name": "002 - Estación 2",
+   "address": "Calle 2 n.º 108",
+   "activate": 1,
+   "no_available": 0,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.632476,
+     40.419903
+    ]
+   },
+   "dock": {
+    "total_bases": 24,
+    "dock_bikes": 2,
+    "free_bases": 22
+   },
+   "light": 1
+  },
+  {
+   "id": 3,
+   "name": "003 - Estación 3",
+   "address": "Calle 3 n.º 35",
+   "activate": 1,
+   "no_available": 0,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.729946,
+     40.458765
+    ]
+   },
+   "dock": {
+    "total_bases": 18,
+    "dock_bikes": 7,
+    "free_bases": 11
+   },
+   "light": 2
+  },
+  {
+   "id": 4,
+   "name": "004 - Estación 4",
+   "address": "Calle 4 n.º 60",
+   "activate": 1,
+   "no_available": 0,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.725156,
+     40.440962
+    ]
+   },
+   "dock": {
+    "total_bases": 27,
+    "dock_bikes": 23,
+    "free_bases": 4
+   },
+   "light": 1
+  },
+  {
+   "id": 5,
+   "name": "005 - Estación 5",
+   "address": "Calle 5 n.º 72",
+   "activate": 1,
+   "no_available": 0,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.685892,
+     40.418994
+    ]
+   },
+   "dock": {
+    "total_bases": 21,
+    "dock_bikes": 15,
+    "free_bases": 6
+   },
+   "light": 1
+  },
+  {
+   "id": 6,
+   "name": "006 - Estación 6",
+   "address": "Calle 6 n.º 106",
+   "activate": 1,
+   "no_available": 0,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.739268,
+     40.416495
+    ]
+   },
+   "dock": {
+    "total_bases": 30,
+    "dock_bikes": 22,
+    "free_bases": 8
+   },
+   "light": 1
+  },
+  {
+   "id": 7,
+   "name": "007 - Estación 7",
+   "address": "Calle 7 n.º 18",
+   "activate": 1,
+   "no_available": 0,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.691605,
+     40.435688
+    ]
+   },
+   "dock": {
+    "total_bases": 27,
+    "dock_bikes": 25,
+    "free_bases": 2
+   },
+   "light": 0
+  },
+  {
+   "id": 8,
+   "name": "008 - Estación 8",
+   "address": "Calle 8 n.º 11",
+   "activate": 1,
+   "no_available": 0,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.678164,
+     40.3802
+    ]
+   },
+   "dock": {
+    "total_bases": 21,
+    "dock_bikes": 3,
+    "free_bases": 18
+   },
+   "light": 2
+  },
+  {
+   "id": 9,
+   "name": "009 - Estación 9",
+   "address": "Calle 9 n.º 93",
+   "activate": 1,
+   "no_available": 0,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.672377,
+     40.440306
+    ]
+   },
+   "dock": {
+    "total_bases": 21,
+    "dock_bikes": 12,
+    "free_bases": 9
+   },
+   "light": 0
+  },
+  {
+   "id": 10,
+   "name": "010 - Estación 10",
+   "address": "Calle 10 n.º 95",
+   "activate": 1,
+   "no_available": 0,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.704931,
+     40.430352
+    ]
+   },
+   "dock": {
+    "total_bases": 21,
+    "dock_bikes": 4,
+    "free_bases": 17
+   },
+   "light": 2
+  },
+  {
+   "id": 11,
+   "name": "011 - Estación 11",
+   "address": "Calle 11 n.º 46",
+   "activate": 1,
+   "no_available": 0,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.681093,
+     40.434859
+    ]
+   },
+   "dock": {
+    "total_bases": 24,
+    "dock_bikes": 10,
+    "free_bases": 14
+   },
+   "light": 2
+  },
+  {
+   "id": 12,
+   "name": "012 - Estación 12",
+   "address": "Calle 12 n.º 45",
+   "activate": 1,
+   "no_available": 0,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.704376,
+     40.447112
+    ]
+   },
+   "dock": {
+    "total_bases": 18,
+    "dock_bikes": 1,
+    "free_bases": 17
+   },
+   "light": 1
+  },
+  {
+   "id": 13,
+   "name": "013 - Estación 13",
+   "address": "Calle 13 n.º 66",
+   "activate": 1,
+   "no_available": 0,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.641331,
+     40.48206
+    ]
+   },
+   "dock": {
+    "total_bases": 24,
+    "dock_bikes": 14,
+    "free_bases": 10
+   },
+   "light": 1
+  },
+  {
+   "id": 14,
+   "name": "014 - Estación 14",
+   "address": "Calle 14 n.º 102",
+   "activate": 1,
+   "no_available": 0,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.655092,
+     40.439956
+    ]
+   },
+   "dock": {
+    "total_bases": 21,
+    "dock_bikes": 6,
+    "free_bases": 15
+   },
+   "light": 1
+  },
+  {
+   "id": 15,
+   "name": "015 - Estación 15",
+   "address": "Calle 15 n.º 36",
+   "activate": 1,
+   "no_available": 0,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.71874,
+     40.409348
+    ]
+   },
+   "dock": {
+    "total_bases": 18,
+    "dock_bikes": 3,
+    "free_bases": 15
+   },
+   "light": 0
+  },
+  {
+   "id": 16,
+   "name": "016 - Estación 16",
+   "address": "Calle 16 n.º 111",
+   "activate": 1,
+   "no_available": 0,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.71808,
+     40.437988
+    ]
+   },
+   "dock": {
+    "total_bases": 24,
+    "dock_bikes": 6,
+    "free_bases": 18
+   },
+   "light": 1
+  },
+  {
+   "id": 17,
+   "name": "017 - Estación 17",
+   "address": "Calle 17 n.º 103",
+   "activate": 1,
+   "no_available": 1,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.686226,
+     40.436516
+    ]
+   },
+   "light": 0
+  },
+  {
+   "id": 18,
+   "name": "018 - Estación 18",
+   "address": "Calle 18 n.º 32",
+   "activate": 1,
+   "no_available": 0,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.747884,
+     40.421631
+    ]
+   },
+   "dock": {
+    "total_bases": 24,
+    "dock_bikes": 6,
+    "free_bases": 18
+   },
+   "light": 0
+  },
+  {
+   "id": 19,
+   "name": "019 - Estación 19",
+   "address": "Calle 19 n.º 52",
+   "activate": 1,
+   "no_available": 0,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.725842,
+     40.409251
+    ]
+   },
+   "dock": {
+    "total_bases": 18,
+    "dock_bikes": 18,
+    "free_bases": 0
+   },
+   "light": 0
+  },
+  {
+   "id": 20,
+   "name": "020 - Estación 20",
+   "address": "Calle 20 n.º 114",
+   "activate": 1,
+   "no_available": 0,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.681212,
+     40.416697
+    ]
+   },
+   "dock": {
+    "total_bases": 18,
+    "dock_bikes": 3,
+    "free_bases": 15
+   },
+   "light": 2
+  },
+  {
+   "id": 21,
+   "name": "021 - Estación 21",
+   "address": "Calle 21 n.º 53",
+   "activate": 1,
+   "no_available": 0,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.717914,
+     40.416342
+    ]
+   },
+   "dock": {
+    "total_bases": 30,
+    "dock_bikes": 2,
+    "free_bases": 28
+   },
+   "light": 2
+  },
+  {
+   "id": 22,
+   "name": "022 - Estación 22",
+   "address": "Calle 22 n.º 21",
+   "activate": 1,
+   "no_available": 0,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.673962,
+     40.416781
+    ]
+   },
+   "dock": {
+    "total_bases": 18,
+    "dock_bikes": 3,
+    "free_bases": 15
+   },
+   "light": 1
+  },
+  {
+   "id": 23,
+   "name": "023 - Estación 23",
+   "address": "Calle 23 n.º 100",
+   "activate": 1,
+   "no_available": 0,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.647549,
+     40.454651
+    ]
+   },
+   "dock": {
+    "total_bases": 18,
+    "dock_bikes": 4,
+    "free_bases": 14
+   },
+   "light": 2
+  },
+  {
+   "id": 24,
+   "name": "024 - Estación 24",
+   "address": "Calle 24 n.º 60",
+   "activate": 1,
+   "no_available": 0,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.711993,
+     40.479646
+    ]
+   },
+   "dock": {
+    "total_bases": 24,
+    "dock_bikes": 15,
+    "free_bases": 9
+   },
+   "light": 0
+  },
+  {
+   "id": 25,
+   "name": "025 - Estación 25",
+   "address": "Calle 25 n.º 26",
+   "activate": 1,
+   "no_available": 0,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.687956,
+     40.439133
+    ]
+   },
+   "dock": {
+    "total_bases": 18,
+    "dock_bikes": 15,
+    "free_bases": 3
+   },
+   "light": 2
+  },
+  {
+   "id": 26,
+   "name": "026 - Estación 26",
+   "address": "Calle 26 n.º 8",
+   "activate": 1,
+   "no_available": 0,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.740194,
+     40.42408
+    ]
+   },
+   "dock": {
+    "total_bases": 21,
+    "dock_bikes": 19,
+    "free_bases": 2
+   },
+   "light": 1
+  },
+  {
+   "id": 27,
+   "name": "027 - Estación 27",
+   "address": "Calle 27 n.º 22",
+   "activate": 1,
+   "no_available": 0,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.735274,
+     40.40072
+    ]
+   },
+   "dock": {
+    "total_bases": 27,
+    "dock_bikes": 3,
+    "free_bases": 24
+   },
+   "light": 0
+  },
+  {
+   "id": 28,
+   "name": "028 - Estación 28",
+   "address": "Calle 28 n.º 114",
+   "activate": 1,
+   "no_available": 0,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.686183,
+     40.455816
+    ]
+   },
+   "dock": {
+    "total_bases": 18,
+    "dock_bikes": 18,
+    "free_bases": 0
+   },
+   "light": 2
+  },
+  {
+   "id": 29,
+   "name": "029 - Estación 29",
+   "address": "Calle 29 n.º 95",
+   "activate": 1,
+   "no_available": 0,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.711841,
+     40.3974
+    ]
+   },
+   "dock": {
+    "total_bases": 30,
+    "dock_bikes": 28,
+    "free_bases": 2
+   },
+   "light": 2
+  },
+  {
+   "id": 30,
+   "name": "030 - Estación 30",
+   "address": "Calle 30 n.º 35",
+   "activate": 1,
+   "no_available": 0,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.718366,
+     40.373172
+    ]
+   },
+   "dock": {
+    "total_bases": 24,
+    "dock_bikes": 18,
+    "free_bases": 6
+   },
+   "light": 1
+  },
+  {
+   "id": 31,
+   "name": "031 - Estación 31",
+   "address": "Calle 31 n.º 42",
+   "activate": 1,
+   "no_available": 0,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.735024,
+     40.416827
+    ]
+   },
+   "dock": {
+    "total_bases": 27,
+    "dock_bikes": 18,
+    "free_bases": 9
+   },
+   "light": 2
+  },
+  {
+   "id": 32,
+   "name": "032 - Estación 32",
+   "address": "Calle 32 n.º 102",
+   "activate": 1,
+   "no_available": 0,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.727441,
+     40.427743
+    ]
+   },
+   "dock": {
+    "total_bases": 30,
+    "dock_bikes": 28,
+    "free_bases": 2
+   },
+   "light": 0
+  },
+  {
+   "id": 33,
+   "name": "033 - Estación 33",
+   "address": "Calle 33 n.º 12",
+   "activate": 1,
+   "no_available": 0,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.702419,
+     40.417703
+    ]
+   },
+   "dock": {
+    "total_bases": 21,
+    "dock_bikes": 11,
+    "free_bases": 10
+   },
+   "light": 1
+  },
+  {
+   "id": 34,
+   "name": "034 - Estación 34",
+   "address": "Calle 34 n.º 6",
+   "activate": 1,
+   "no_available": 0,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.638443,
+     40.449507
+    ]
+   },
+   "dock": {
+    "total_bases": 21,
+    "dock_bikes": 15,
+    "free_bases": 6
+   },
+   "light": 1
+  },
+  {
+   "id": 35,
+   "name": "035 - Estación 35",
+   "address": "Calle 35 n.º 98",
+   "activate": 1,
+   "no_available": 0,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.703531,
+     40.454145
+    ]
+   },
+   "dock": {
+    "total_bases": 27,
+    "dock_bikes": 22,
+    "free_bases": 5
+   },
+   "light": 1
+  },
+  {
+   "id": 36,
+   "name": "036 - Estación 36",
+   "address": "Calle 36 n.º 90",
+   "activate": 1,
+   "no_available": 0,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.688239,
+     40.466554
+    ]
+   },
+   "dock": {
+    "total_bases": 24,
+    "dock_bikes": 19,
+    "free_bases": 5
+   },
+   "light": 2
+  },
+  {
+   "id": 37,
+   "name": "037 - Estación 37",
+   "address": "Calle 37 n.º 18",
+   "activate": 1,
+   "no_available": 0,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.727321,
+     40.421348
+    ]
+   },
+   "dock": {
+    "total_bases": 18,
+    "dock_bikes": 5,
+    "free_bases": 13
+   },
+   "light": 0
+  },
+  {
+   "id": 38,
+   "name": "038 - Estación 38",
+   "address": "Calle 38 n.º 65",
+   "activate": 1,
+   "no_available": 0,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.655368,
+     40.45939
+    ]
+   },
+   "dock": {
+    "total_bases": 27,
+    "dock_bikes": 16,
+    "free_bases": 11
+   },
+   "light": 2
+  },
+  {
+   "id": 39,
+   "name": "039 - Estación 39",
+   "address": "Calle 39 n.º 111",
+   "activate": 1,
+   "no_available": 0,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.706501,
+     40.401793
+    ]
+   },
+   "dock": {
+    "total_bases": 18,
+    "dock_bikes": 2,
+    "free_bases": 16
+   },
+   "light": 2
+  },
+  {
+   "id": 40,
+   "name": "040 - Estación 40",
+   "address": "Calle 40 n.º 39",
+   "activate": 1,
+   "no_available": 0,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.697495,
+     40.424161
+    ]
+   },
+   "dock": {
+    "total_bases": 21,
+    "dock_bikes": 1,
+    "free_bases": 20
+   },
+   "light": 1
+  }
+ ]
+}

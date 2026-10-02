@@ -6,6 +6,8 @@ Artificial Intelligence. ETSI Caminos, Canales y Puertos, Universidad Politécni
 - **Session 1 — From file to structure:** data models in civil engineering.
 - **Session 2 — Extraction and validation:** getting data out of PDFs, web tables and satellite
   imagery, and checking it against an independent source.
+- **Session 3 — JSON, APIs and scraping:** nested documents, a paginated API with its envelope
+  and provenance, and scraping a page the polite way.
 
 ## Contents
 
@@ -20,7 +22,10 @@ Artificial Intelligence. ETSI Caminos, Canales y Puertos, Universidad Politécni
 |   |-- Lab_1_1_reading_files.ipynb
 |   |-- Lab_1_2_object_and_field.ipynb
 |   |-- Lab_2_1_extraction_and_validation.ipynb
-|   '-- Lab_2_2_web_table_and_satellite.ipynb
+|   |-- Lab_2_2_web_table_and_satellite.ipynb
+|   |-- Lab_3_1_json.ipynb
+|   |-- Lab_3_2_api_pipeline.ipynb
+|   '-- Lab_3_3_web_scraping.ipynb
 |-- master/                            SOURCE notebooks, with the answers; never pushed
 |   '-- one per lab, same file names as notebooks/
 |-- solutions/                         instructor versions built from master/, never pushed
@@ -34,9 +39,11 @@ Artificial Intelligence. ETSI Caminos, Canales y Puertos, Universidad Politécni
 |   |-- tpl.py                         component library that reproduces the template
 |   |-- build_tpl.py                   builds the deck from those components
 |   |-- build_calendar_slide.py        builds slide 2 on its own, as a one-slide file
-|   '-- s02/                           the same tooling for session 2
+|   |-- s02/                           the same tooling for session 2
+|   '-- s03/                           the same tooling for session 3
 |-- SOURCES.md                         provenance, licence and date of the session 1 data
 |-- SOURCES_session2.md                the same for session 2
+|-- SOURCES_session3.md                the same for session 3
 |-- DEPLOY.md                          how to publish the labs to Colab, with a diagram
 |-- PUSH.md                            the four commands to push this folder to GitHub
 |-- .gitignore                         keeps master/ and solutions/ out of the public repository
@@ -258,4 +265,7 @@ slide 34.
 - [Lab_1_2_object_and_field.ipynb](https://colab.research.google.com/github/antiafer/acs-upm-mod2-s01/blob/main/notebooks/Lab_1_2_object_and_field.ipynb)  [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/antiafer/acs-upm-mod2-s01/blob/main/notebooks/Lab_1_2_object_and_field.ipynb)
 - [Lab_2_1_extraction_and_validation.ipynb](https://colab.research.google.com/github/antiafer/acs-upm-mod2-s01/blob/main/notebooks/Lab_2_1_extraction_and_validation.ipynb)  [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/antiafer/acs-upm-mod2-s01/blob/main/notebooks/Lab_2_1_extraction_and_validation.ipynb)
 - [Lab_2_2_web_table_and_satellite.ipynb](https://colab.research.google.com/github/antiafer/acs-upm-mod2-s01/blob/main/notebooks/Lab_2_2_web_table_and_satellite.ipynb)  [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/antiafer/acs-upm-mod2-s01/blob/main/notebooks/Lab_2_2_web_table_and_satellite.ipynb)
+- [Lab_3_1_json.ipynb](https://colab.research.google.com/github/antiafer/acs-upm-mod2-s01/blob/main/notebooks/Lab_3_1_json.ipynb)  [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/antiafer/acs-upm-mod2-s01/blob/main/notebooks/Lab_3_1_json.ipynb)
+- [Lab_3_2_api_pipeline.ipynb](https://colab.research.google.com/github/antiafer/acs-upm-mod2-s01/blob/main/notebooks/Lab_3_2_api_pipeline.ipynb)  [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/antiafer/acs-upm-mod2-s01/blob/main/notebooks/Lab_3_2_api_pipeline.ipynb)
+- [Lab_3_3_web_scraping.ipynb](https://colab.research.google.com/github/antiafer/acs-upm-mod2-s01/blob/main/notebooks/Lab_3_3_web_scraping.ipynb)  [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/antiafer/acs-upm-mod2-s01/blob/main/notebooks/Lab_3_3_web_scraping.ipynb)
 <!-- /COLAB -->

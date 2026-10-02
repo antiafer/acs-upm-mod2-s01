@@ -1,0 +1,89 @@
+{
+ "@context": {
+  "c": "http://www.w3.org/2004/02/skos/core#"
+ },
+ "page": 3,
+ "page_size": 25,
+ "total": 63,
+ "next": null,
+ "@graph": [
+  {
+   "id": 1050,
+   "name": "Aforo 1050",
+   "district": "Retiro",
+   "intensity": 184
+  },
+  {
+   "id": 1051,
+   "name": "Aforo 1051",
+   "district": "Arganzuela",
+   "intensity": 763
+  },
+  {
+   "id": 1052,
+   "name": "Aforo 1052",
+   "district": "Retiro",
+   "intensity": 2354
+  },
+  {
+   "id": 1053,
+   "name": "Aforo 1053",
+   "district": "Centro",
+   "intensity": 1223
+  },
+  {
+   "id": 1054,
+   "name": "Aforo 1054",
+   "district": "Retiro",
+   "intensity": 1877
+  },
+  {
+   "id": 1055,
+   "name": "Aforo 1055",
+   "district": "Centro",
+   "intensity": 2003
+  },
+  {
+   "id": 1056,
+   "name": "Aforo 1056",
+   "district": "Arganzuela",
+   "intensity": 1804
+  },
+  {
+   "id": 1057,
+   "name": "Aforo 1057",
+   "district": "Arganzuela",
+   "intensity": 2048
+  },
+  {
+   "id": 1058,
+   "name": "Aforo 1058",
+   "district": "Retiro",
+   "intensity": 1401
+  },
+  {
+   "id": 1059,
+   "name": "Aforo 1059",
+   "district": "Centro",
+   "intensity": 1484
+  },
+  {
+   "id": 1060,
+   "name": "Aforo 1060",
+   "district": "Centro",
+   "intensity": 247
+  },
+  {
+   "id": 1061,
+   "name": "Aforo 1061",
+   "district": "Chamartín",
+   "intensity": 2179
+  },
+  {
+   "id": 1062,
+   "name": "Aforo 1062",
+   "district": "Arganzuela",
+   "intensity": 1981
+  }
+ ]
+}
