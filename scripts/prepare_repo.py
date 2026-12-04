@@ -15,7 +15,7 @@ NOTEBOOKS = ["Lab_1_1_reading_files.ipynb", "Lab_1_2_object_and_field.ipynb",
              "Lab_2_1_extraction_and_validation.ipynb",
              "Lab_2_2_web_table_and_satellite.ipynb",
              "Lab_3_1_json.ipynb", "Lab_3_2_api_pipeline.ipynb",
-             "Lab_3_3_web_scraping.ipynb"]
+             "Lab_3_3_web_scraping.ipynb", "19_figures.ipynb"]
 BADGE = "https://colab.research.google.com/assets/colab-badge.svg"
 
 

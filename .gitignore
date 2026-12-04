@@ -34,3 +34,8 @@ notebooks/*.jsonl
 notebooks/*.csv
 notebooks/*.html
 notebooks/raw/
+
+# session 19 downloads its data pack beside the notebook when run locally
+notebooks/data/
+notebooks/*.zip
+notebooks/README.txt
