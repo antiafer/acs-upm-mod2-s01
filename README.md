@@ -10,6 +10,8 @@ Artificial Intelligence. ETSI Caminos, Canales y Puertos, Universidad Politécni
   and provenance, and scraping a page the polite way.
 - **Session 19 — Principles of data visualization:** charts as encodings in Altair, perception,
   graphical integrity and uncertainty.
+- **Session 20 — Interactive data visualization:** tooltips, brushes and linked views, maps, and
+  exporting the capstone figure.
 
 ## Contents
 
@@ -28,7 +30,8 @@ Artificial Intelligence. ETSI Caminos, Canales y Puertos, Universidad Politécni
 |   |-- Lab_3_1_json.ipynb
 |   |-- Lab_3_2_api_pipeline.ipynb
 |   |-- Lab_3_3_web_scraping.ipynb
-|   '-- 19_figures.ipynb              session 19; downloads data/session19_data.zip itself
+|   |-- 19_figures.ipynb              session 19; downloads data/session19_data.zip itself
+|   '-- 20_interactive.ipynb          session 20; downloads data/session20_data.zip itself
 |-- master/                            SOURCE notebooks, with the answers; never pushed
 |   '-- one per lab, same file names as notebooks/
 |-- solutions/                         instructor versions built from master/, never pushed
@@ -273,4 +276,5 @@ slide 34.
 - [Lab_3_2_api_pipeline.ipynb](https://colab.research.google.com/github/antiafer/acs-upm-mod2-s01/blob/main/notebooks/Lab_3_2_api_pipeline.ipynb)  [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/antiafer/acs-upm-mod2-s01/blob/main/notebooks/Lab_3_2_api_pipeline.ipynb)
 - [Lab_3_3_web_scraping.ipynb](https://colab.research.google.com/github/antiafer/acs-upm-mod2-s01/blob/main/notebooks/Lab_3_3_web_scraping.ipynb)  [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/antiafer/acs-upm-mod2-s01/blob/main/notebooks/Lab_3_3_web_scraping.ipynb)
 - [19_figures.ipynb](https://colab.research.google.com/github/antiafer/acs-upm-mod2-s01/blob/main/notebooks/19_figures.ipynb)  [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/antiafer/acs-upm-mod2-s01/blob/main/notebooks/19_figures.ipynb)
+- [20_interactive.ipynb](https://colab.research.google.com/github/antiafer/acs-upm-mod2-s01/blob/main/notebooks/20_interactive.ipynb)  [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/antiafer/acs-upm-mod2-s01/blob/main/notebooks/20_interactive.ipynb)
 <!-- /COLAB -->
